@@ -1,0 +1,22 @@
+//Para iniciar en pruebas la vista 
+Dotnet run
+
+//Almacena los estados del app
+JSON Storage: State is saved to %LocalAppData%\PausaActiva\pause_state.json
+//Ruta
+C:\Users\Simetric\AppData\Local\PausaActiva
+
+
+//Para compilar y pasar los archivos de bin/relases/win/publish
+//Pasar todos los del watchdog al del pausaActiva.app
+dotnet publish -c Release -r win-x64
+
+//Crear la carpeta /PausaActiva en /:C
+//Pegar todo lo de /publish del servicio en esta carpeta
+//CMD Como administrador para crear el servicio
+sc create PausaActivaService binPath= "C:\PausaActiva\PausaActiva.Service.exe" start= auto
+
+//Comando para detener el servicio 
+sc stop PausaActivaService
+//Comando para eliminar el servicio
+sc delete PausaActivaService

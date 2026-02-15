@@ -1,0 +1,6 @@
+C:\Users\Simetric\Documents\delete\pausasActivas\PausaActiva.App\bin\Release\net10.0-windows\win-x64\publish\PausaActiva.App.exe
+C:\Users\Simetric\Documents\delete\pausasActivas\PausaActiva.App\bin\Release\net10.0-windows\win-x64\publish\Assets\video.mp4
+C:\Users\Simetric\Documents\delete\pausasActivas\PausaActiva.App\bin\Release\net10.0-windows\win-x64\publish\PausaActiva.App.dll
+C:\Users\Simetric\Documents\delete\pausasActivas\PausaActiva.App\bin\Release\net10.0-windows\win-x64\publish\PausaActiva.App.deps.json
+C:\Users\Simetric\Documents\delete\pausasActivas\PausaActiva.App\bin\Release\net10.0-windows\win-x64\publish\PausaActiva.App.runtimeconfig.json
+C:\Users\Simetric\Documents\delete\pausasActivas\PausaActiva.App\bin\Release\net10.0-windows\win-x64\publish\PausaActiva.App.pdb

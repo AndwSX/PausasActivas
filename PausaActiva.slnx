@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PausaActiva.App/PausaActiva.App.csproj" />
+  <Project Path="PausaActiva.Service/PausaActiva.Service.csproj" />
+  <Project Path="PausaActiva.Watchdog/PausaActiva.Watchdog.csproj" />
+</Solution>

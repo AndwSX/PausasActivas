@@ -1,0 +1,14 @@
+C:\Users\Simetric\Documents\delete\pausasActivas\PausaActiva.Watchdog\bin\Release\net10.0\win-x64\PausaActiva.Watchdog.exe
+C:\Users\Simetric\Documents\delete\pausasActivas\PausaActiva.Watchdog\bin\Release\net10.0\win-x64\PausaActiva.Watchdog.deps.json
+C:\Users\Simetric\Documents\delete\pausasActivas\PausaActiva.Watchdog\bin\Release\net10.0\win-x64\PausaActiva.Watchdog.runtimeconfig.json
+C:\Users\Simetric\Documents\delete\pausasActivas\PausaActiva.Watchdog\bin\Release\net10.0\win-x64\PausaActiva.Watchdog.dll
+C:\Users\Simetric\Documents\delete\pausasActivas\PausaActiva.Watchdog\bin\Release\net10.0\win-x64\PausaActiva.Watchdog.pdb
+C:\Users\Simetric\Documents\delete\pausasActivas\PausaActiva.Watchdog\obj\Release\net10.0\win-x64\PausaActiva.Watchdog.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Simetric\Documents\delete\pausasActivas\PausaActiva.Watchdog\obj\Release\net10.0\win-x64\PausaActiva.Watchdog.AssemblyInfoInputs.cache
+C:\Users\Simetric\Documents\delete\pausasActivas\PausaActiva.Watchdog\obj\Release\net10.0\win-x64\PausaActiva.Watchdog.AssemblyInfo.cs
+C:\Users\Simetric\Documents\delete\pausasActivas\PausaActiva.Watchdog\obj\Release\net10.0\win-x64\PausaActiva.Watchdog.csproj.CoreCompileInputs.cache
+C:\Users\Simetric\Documents\delete\pausasActivas\PausaActiva.Watchdog\obj\Release\net10.0\win-x64\PausaActiva.Watchdog.dll
+C:\Users\Simetric\Documents\delete\pausasActivas\PausaActiva.Watchdog\obj\Release\net10.0\win-x64\refint\PausaActiva.Watchdog.dll
+C:\Users\Simetric\Documents\delete\pausasActivas\PausaActiva.Watchdog\obj\Release\net10.0\win-x64\PausaActiva.Watchdog.pdb
+C:\Users\Simetric\Documents\delete\pausasActivas\PausaActiva.Watchdog\obj\Release\net10.0\win-x64\PausaActiva.Watchdog.genruntimeconfig.cache
+C:\Users\Simetric\Documents\delete\pausasActivas\PausaActiva.Watchdog\obj\Release\net10.0\win-x64\ref\PausaActiva.Watchdog.dll
